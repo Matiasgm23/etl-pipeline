@@ -1,0 +1,9 @@
+id,name,status,amount,created_at
+1,Acme Corporation,active,15000.00,2024-01-10T09:00:00
+2,Beta Industries,inactive,8750.50,2024-01-15T14:30:00
+3,Gamma Solutions,pending,22100.00,2024-01-20T11:00:00
+4,Delta Systems,active,5000.00,2024-02-01T08:45:00
+5,Epsilon Partners,active,31250.75,2024-02-10T16:20:00
+6,Zeta Technologies,pending,9900.00,2024-02-14T12:00:00
+7,Eta Consulting,inactive,400.00,2024-02-20T10:15:00
+8,Theta Logistics,active,67000.00,2024-03-01T09:30:00
